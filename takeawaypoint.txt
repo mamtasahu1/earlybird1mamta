@@ -1,0 +1,15 @@
+install prettier extension 
+right click >> format document with >> configure default >> prettier 
+setting >> setting >> search format on save >> check on format on save  
+
+
+copy paste 
+   line copy 
+        place curser in line, copy,paste
+        alt+shift  
+   word select 
+         double click at word 
+
+find and replace 
+ ctrl+ D 
+ ctrl+ f 
